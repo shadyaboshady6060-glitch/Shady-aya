@@ -3,91 +3,104 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>شادي ❤️ آية | One Day Forever</title>
+<title>شادي ❤️ آية</title>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Cairo',sans-serif;background:#0f0f0f;color:#fff;text-align:center;overflow-x:hidden}
-.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.75)),url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1200') center/cover}
-.hero h1{font-family:'Amiri',serif;font-size:70px;line-height:1.1;text-shadow:0 5px 20px #000}
-.hero h1 span{color:#ffb3c1}
-.gold{color:#e8c07a;font-size:20px;letter-spacing:2px;margin:10px}
-.card{background:#fff;color:#333;border-radius:30px;padding:30px 20px;margin:20px 15px;box-shadow:0 15px 40px rgba(0,0,0,.3)}
+#cover{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px;background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.8)),url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1200') center/cover}
+.envelope{font-size:90px;animation:float 2s infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+#cover h1{font-family:'Amiri',serif;font-size:55px;line-height:1.2;margin:15px 0}
+.btn-open{background:linear-gradient(45deg,#d4a24e,#ff6b8a);color:#fff;border:none;padding:18px 45px;border-radius:50px;font-size:22px;font-weight:900;cursor:pointer;margin-top:20px;box-shadow:0 10px 30px rgba(255,107,138,.5)}
+#content{display:none}
+.hero{padding:40px 20px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.75)),url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1200') center/cover}
+.hero h2{font-family:'Amiri',serif;font-size:60px;line-height:1.1}
+.hero h2 span{color:#ffb3c1}
+.card{background:#fff;color:#333;border-radius:30px;padding:30px 20px;margin:20px 15px}
 .date{font-size:48px;font-weight:900;color:#b76e4a}
 .count{display:flex;justify-content:center;gap:10px;margin:20px 0}
 .count div{background:#fff8f0;border-radius:18px;padding:14px;width:72px;border:1px solid #f0d5c0}
 .count b{font-size:28px;display:block;color:#b76e4a}
 .story{background:#1a1a1a;padding:30px 20px;margin:0 15px 20px;border-radius:30px;border:1px solid #333}
-.story h2{color:#e8c07a;margin-bottom:12px}
 .link{display:block;background:#b76e4a;color:#fff !important;text-decoration:none;padding:16px;border-radius:50px;font-weight:900;margin:12px 0;font-size:18px}
 .wa{background:#25D366}
-.heart{position:fixed;top:-20px;animation:fall linear infinite;z-index:1;pointer-events:none}
+.heart{position:fixed;top:-20px;animation:fall linear infinite;z-index:999;pointer-events:none}
 @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+#player{position:fixed;bottom:5px;left:5px;width:1px;height:1px;opacity:0;pointer-events:none}
 </style>
 </head>
 <body>
 
-<!-- أغنية تامر عاشور - مكاني الصح - تشتغل تلقائي -->
-<div id="player" style="position:fixed;bottom:5px;left:5px;width:1px;height:1px;opacity:0;pointer-events:none">
-  <iframe id="yt" width="300" height="200" src="https://www.youtube.com/embed/8m5p1P9wJ8Y?autoplay=1&mute=0&loop=1&playlist=8m5p1P9wJ8Y" allow="autoplay; encrypted-media"></iframe>
+<!-- الشاشة الأولى - الدعوة بره -->
+<div id="cover">
+  <div class="envelope">💌</div>
+  <p style="color:#e8c07a;letter-spacing:2px">✦ ONE DAY FOREVER ✦</p>
+  <h1>دعوة فرح<br>شادي & آية</h1>
+  <p style="font-size:18px;opacity:.9">عندنا ليك مفاجأة حلوة جوة 💖</p>
+  <button class="btn-open" onclick="openInvite()">✉️ افتح الدعوة</button>
+  <p style="font-size:14px;opacity:.7;margin-top:12px">دوس على الزرار عشان تشوف التفاصيل والأغنية</p>
 </div>
 
-<div class="hero">
-  <p class="gold">✦ ONE DAY FOREVER ✦</p>
-  <p style="font-size:20px">دعوة فرح</p>
-  <h1><span>شادي</span><br>&<br><span>آية</span></h1>
-  <p style="margin-top:15px;font-size:22px;font-weight:900;line-height:1.8">هو نصيبي<br>اللي أنا بحمد ربنا إني قابلته ❤️</p>
-  <p style="font-size:15px;opacity:.8;margin-top:10px">المس الشاشة عشان أغنيتنا تشتغل 🎵</p>
-</div>
-
-<div class="card">
-  <p>موعدنا</p>
-  <div class="date">19 / 12</div>
-  <p style="font-size:20px;font-weight:900">السبت 19 ديسمبر 2026</p>
-  <p>الساعة 7 مساءً</p>
-  <div style="font-size:22px;font-weight:900;margin:15px 0">📍 قاعة سالي بارك<br><small style="font-size:16px;color:#888">( أبو العطا )</small></div>
-  <div class="count">
-    <div><b id="d">0</b><span>يوم</span></div>
-    <div><b id="h">0</b><span>ساعة</span></div>
-    <div><b id="m">0</b><span>دقيقة</span></div>
-    <div><b id="s">0</b><span>ثانية</span></div>
+<!-- المحتوى اللي بيظهر بعد الفتح -->
+<div id="content">
+  <div id="player">
+    <iframe id="yt" width="300" height="200" src="" allow="autoplay; encrypted-media"></iframe>
   </div>
-  <a class="link" href="https://www.google.com/maps/search/?api=1&query=قاعة+سالي+بارك+ابو+العطا" target="_blank">📍 اضغط للوصول للقاعة</a>
-  <a class="link wa" href="https://wa.me/201000000000?text=مبروك%20يا%20شادي%20وآية%20جايين%20الفرح" target="_blank">أكّد حضورك واتساب 💚</a>
-</div>
 
-<div class="story">
-  <h2>💌 قصتنا</h2>
-  <p style="line-height:2;font-size:18px">يا نصيبي اللي أنا بحمد ربنا على إني قابلته<br>يا مكاني الصح ونصي الحلو اللي أنا كملته<br><br>ربنا جمعنا على الحب والمودة،<br>ووجودكم معانا هو أجمل هدية ❤️</p>
-  <p style="margin-top:15px;color:#e8c07a;font-weight:900">شادي & آية - 19 / 12</p>
-</div>
+  <div class="hero">
+    <p style="color:#e8c07a">دعوة فرح</p>
+    <h2><span>شادي</span><br>&<br><span>آية</span></h2>
+    <p style="margin-top:15px;font-size:22px;font-weight:900;line-height:1.8">هو نصيبي<br>اللي أنا بحمد ربنا إني قابلته ❤️</p>
+    <p style="margin-top:10px">🎵 شغالة دلوقتي: تامر عاشور - مكاني الصح</p>
+  </div>
 
-<p style="padding:20px;color:#999">بحضوركم تكمل فرحتنا ✨<br>Made with ❤️</p>
+  <div class="card">
+    <p>موعدنا</p>
+    <div class="date">19 / 12</div>
+    <p style="font-size:20px;font-weight:900">السبت 19 ديسمبر 2026</p>
+    <p>الساعة 7 مساءً</p>
+    <div style="font-size:22px;font-weight:900;margin:15px 0">📍 قاعة سالي بارك<br><small style="font-size:16px;color:#888">( أبو العطا )</small></div>
+    <div class="count">
+      <div><b id="d">0</b><span>يوم</span></div>
+      <div><b id="h">0</b><span>ساعة</span></div>
+      <div><b id="m">0</b><span>دقيقة</span></div>
+      <div><b id="s">0</b><span>ثانية</span></div>
+    </div>
+    <a class="link" href="https://www.google.com/maps/search/?api=1&query=قاعة+سالي+بارك+ابو+العطا" target="_blank">📍 اضغط للوصول للقاعة</a>
+    <a class="link wa" href="https://wa.me/201000000000?text=مبروك%20يا%20شادي%20وآية%20جايين%20الفرح" target="_blank">أكّد حضورك واتساب 💚</a>
+  </div>
+
+  <div class="story">
+    <h2 style="color:#e8c07a">💌 قصتنا</h2>
+    <p style="line-height:2;font-size:18px">يا نصيبي اللي أنا بحمد ربنا على إني قابلته<br>يا مكاني الصح ونصي الحلو اللي أنا كملته<br><br>وجودكم معانا هو أجمل هدية ❤️</p>
+    <p style="margin-top:15px;color:#e8c07a;font-weight:900">شادي & آية - 19 / 12</p>
+  </div>
+  <p style="padding:20px;color:#999">بحضوركم تكمل فرحتنا ✨</p>
+</div>
 
 <script>
-let started = false;
-function playSong(){
-  if(started) return; started = true;
-  let yt = document.getElementById('yt');
-  yt.src = "https://www.youtube.com/embed/8m5p1P9wJ8Y?autoplay=1&loop=1&playlist=8m5p1P9wJ8Y";
+function openInvite(){
+  document.getElementById('cover').style.display='none';
+  document.getElementById('content').style.display='block';
+  // شغل الأغنية
+  document.getElementById('yt').src="https://www.youtube.com/embed/8m5p1P9wJ8Y?autoplay=1&loop=1&playlist=8m5p1P9wJ8Y";
+  // شغل القلوب
+  for(let i=0;i<25;i++){
+    let h=document.createElement('div');h.className='heart';h.innerText=['❤️','🌹','✨','💖'][Math.floor(Math.random()*4)];
+    h.style.left=Math.random()*100+'vw';h.style.animationDuration=(Math.random()*3+3)+'s';h.style.fontSize=(Math.random()*15+15)+'px';document.body.appendChild(h);
+  }
+  window.scrollTo(0,0);
 }
-document.addEventListener('click', playSong);
-document.addEventListener('touchstart', playSong);
-window.addEventListener('load', playSong);
-
-const target = new Date("2026-12-19T19:00:00").getTime();
+const target=new Date("2026-12-19T19:00:00").getTime();
 setInterval(()=>{
-  const now = new Date().getTime(); let diff = target - now; if(diff<0) diff=0;
-  document.getElementById("d").innerText = Math.floor(diff/(1000*60*60*24));
-  document.getElementById("h").innerText = Math.floor((diff%(1000*60*60*24))/(1000*60*60));
-  document.getElementById("m").innerText = Math.floor((diff%(1000*60*60))/(1000*60));
-  document.getElementById("s").innerText = Math.floor((diff%(1000*60))/1000);
+  const now=new Date().getTime();let diff=target-now;if(diff<0)diff=0;
+  let d=document.getElementById("d"); if(!d) return;
+  d.innerText=Math.floor(diff/(1000*60*60*24));
+  document.getElementById("h").innerText=Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+  document.getElementById("m").innerText=Math.floor((diff%(1000*60*60))/(1000*60));
+  document.getElementById("s").innerText=Math.floor((diff%(1000*60))/1000);
 },1000);
-
-for(let i=0;i<20;i++){
-  let h=document.createElement('div');h.className='heart';h.innerText=['❤️','🌹','✨','💖'][Math.floor(Math.random()*4)];
-  h.style.left=Math.random()*100+'vw';h.style.animationDuration=(Math.random()*3+3)+'s';h.style.fontSize=(Math.random()*15+15)+'px';document.body.appendChild(h);
-}
 </script>
 </body>
 </html>
