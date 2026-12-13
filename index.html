@@ -3,61 +3,88 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>شادي ❤️ آية</title>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+<title>شادي ❤️ آية | One Day Forever</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@400;700;900&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:'Cairo',sans-serif;background:#fff8f0;color:#3a2a2a;text-align:center}
-  .hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px;background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.55)),url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1200') center/cover}
-  .hero h1{font-family:'Amiri',serif;font-size:60px;color:#fff;line-height:1.2}
-  .hero p{color:#ffd9a0;font-size:22px;margin:10px 0}
-  .card{background:#fff;border-radius:25px;padding:30px 20px;margin:-40px 15px 20px;box-shadow:0 10px 30px rgba(0,0,0,.12);position:relative}
-  .date{font-size:42px;font-weight:900;color:#b76e4a}
-  .hall{font-size:20px;margin:10px 0;font-weight:700}
-  .count{display:flex;justify-content:center;gap:10px;margin:20px 0}
-  .count div{background:#fff8f0;border:1px solid #f0d5c0;border-radius:15px;padding:12px;width:70px}
-  .count b{font-size:26px;display:block;color:#b76e4a}
-  .btn{display:block;background:#b76e4a;color:#fff !important;text-decoration:none;padding:15px;border-radius:50px;font-weight:900;margin:12px 0;font-size:18px}
-  .btn2{background:#25D366}
-  .footer{padding:20px;color:#999;font-size:14px}
-  .heart{font-size:40px;animation:beat 1s infinite}
-  @keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Cairo',sans-serif;background:#0f0f0f;color:#fff;text-align:center;overflow-x:hidden}
+.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.75)),url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1200') center/cover;position:relative}
+.hero h1{font-family:'Amiri',serif;font-size:70px;line-height:1.1;text-shadow:0 5px 20px #000}
+.hero h1 span{color:#ffb3c1}
+.gold{color:#e8c07a;font-size:20px;letter-spacing:2px;margin:10px}
+.btn{background:linear-gradient(45deg,#d4a24e,#ff6b8a);color:#fff;border:none;padding:16px 30px;border-radius:50px;font-size:19px;font-weight:900;cursor:pointer;margin:15px;box-shadow:0 10px 25px rgba(255,107,138,.4)}
+.card{background:#fff;color:#333;border-radius:30px;padding:30px 20px;margin:20px 15px;box-shadow:0 15px 40px rgba(0,0,0,.3)}
+.date{font-size:48px;font-weight:900;color:#b76e4a}
+.count{display:flex;justify-content:center;gap:10px;margin:20px 0}
+.count div{background:#fff8f0;border-radius:18px;padding:14px;width:72px;border:1px solid #f0d5c0}
+.count b{font-size:28px;display:block;color:#b76e4a}
+.story{background:#1a1a1a;padding:30px 20px;margin:0 15px 20px;border-radius:30px;border:1px solid #333}
+.story h2{color:#e8c07a;margin-bottom:12px}
+.link{display:block;background:#b76e4a;color:#fff !important;text-decoration:none;padding:16px;border-radius:50px;font-weight:900;margin:12px 0;font-size:18px}
+.wa{background:#25D366}
+.music{position:fixed;bottom:20px;left:20px;z-index:999;background:#ff6b8a;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;cursor:pointer;box-shadow:0 5px 20px rgba(0,0,0,.5);animation:beat 1.2s infinite}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.15)}}
+.heart{position:fixed;top:-20px;animation:fall linear infinite;z-index:1;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
 </style>
 </head>
 <body>
+
+<audio id="song" loop>
+  <source src="https://cdn.pixabay.com/audio/2023/09/26/audio_1c1e5c3e3a.mp3" type="audio/mpeg">
+</audio>
+<div class="music" onclick="toggleMusic()">🎵</div>
+
 <div class="hero">
-  <div class="heart">❤️</div>
-  <p>دعوة فرح</p>
-  <h1>شادي<br>و<br>آية</h1>
-  <p>One Day Forever</p>
-  <p style="color:#fff;font-size:16px">يسعدنا تشريفكم ومشاركتنا فرحتنا</p>
+  <p class="gold">✦ ONE DAY FOREVER ✦</p>
+  <p style="font-size:20px">دعوة فرح</p>
+  <h1><span>شادي</span><br>&<br><span>آية</span></h1>
+  <p style="margin-top:10px;font-size:17px">في ليلة من أجمل ليالي العمر<br>يسعدنا تشريفكم</p>
+  <button class="btn" onclick="toggleMusic()">▶️ شغّل أغنية فرحنا</button>
+  <p style="font-size:14px;opacity:.8">اضغط على الأغنية 🎵</p>
 </div>
+
 <div class="card">
   <p>موعدنا</p>
   <div class="date">19 / 12</div>
-  <p>الجمعة 19 ديسمبر</p>
-  <div class="hall">📍 قاعة سالي بارك<br><small>( أبو العطا )</small></div>
+  <p>الجمعة 19 ديسمبر 2026 - الساعة 7 مساءً</p>
+  <div style="font-size:22px;font-weight:900;margin:15px 0">📍 قاعة سالي بارك<br><small style="font-size:16px;color:#888">( أبو العطا )</small></div>
   <div class="count">
     <div><b id="d">0</b><span>يوم</span></div>
     <div><b id="h">0</b><span>ساعة</span></div>
     <div><b id="m">0</b><span>دقيقة</span></div>
     <div><b id="s">0</b><span>ثانية</span></div>
   </div>
-  <a class="btn" href="https://www.google.com/maps/search/?api=1&query=قاعة+سالي+بارك+ابو+العطا" target="_blank">📍 اضغط للوصول للقاعة</a>
-  <a class="btn btn2" href="https://wa.me/201000000000?text=مبروك%20يا%20شادي%20وآية%20جايين%20الفرح" target="_blank">أكّد حضورك على واتساب</a>
-  <p style="margin-top:15px">بحضوركم تكمل فرحتنا ✨</p>
+  <a class="link" href="https://www.google.com/maps/search/?api=1&query=قاعة+سالي+بارك+ابو+العطا" target="_blank">📍 اضغط للوصول للقاعة</a>
+  <a class="link wa" href="https://wa.me/201000000000?text=مبروك%20يا%20شادي%20وآية%20جايين%20الفرح" target="_blank">أكّد حضورك واتساب 💚</a>
 </div>
-<div class="footer">Made with ❤️ - شادي & آية - 19/12</div>
+
+<div class="story">
+  <h2>💌 قصتنا</h2>
+  <p style="line-height:1.9;font-size:17px">ربنا جمعنا على الحب والمودة،<br>واليوم بنكتب أول صفحة في حكايتنا...<br>وجودكم معانا هو أجمل هدية ❤️</p>
+  <p style="margin-top:15px;color:#e8c07a;font-weight:900">شادي & آية</p>
+</div>
+
+<p style="padding:20px;color:#999">بحضوركم تكمل فرحتنا ✨<br>Made with ❤️</p>
+
 <script>
-  const target = new Date("2026-12-19T19:00:00").getTime();
-  setInterval(()=>{
-    const now = new Date().getTime();
-    let diff = target - now; if(diff<0) diff=0;
-    document.getElementById("d").innerText = Math.floor(diff/(1000*60*60*24));
-    document.getElementById("h").innerText = Math.floor((diff%(1000*60*60*24))/(1000*60*60));
-    document.getElementById("m").innerText = Math.floor((diff%(1000*60*60))/(1000*60));
-    document.getElementById("s").innerText = Math.floor((diff%(1000*60))/1000);
-  },1000);
+let playing=false;
+function toggleMusic(){
+  const a=document.getElementById('song');
+  if(!playing){a.play();playing=true;alert('الأغنية شغالة دلوقتي 🎵❤️')} else {a.pause();playing=false;}
+}
+const target=new Date("2026-12-19T19:00:00").getTime();
+setInterval(()=>{
+  const now=new Date().getTime();let diff=target-now;if(diff<0)diff=0;
+  document.getElementById("d").innerText=Math.floor(diff/(1000*60*60*24));
+  document.getElementById("h").innerText=Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+  document.getElementById("m").innerText=Math.floor((diff%(1000*60*60))/(1000*60));
+  document.getElementById("s").innerText=Math.floor((diff%(1000*60))/1000);
+},1000);
+for(let i=0;i<20;i++){
+  let h=document.createElement('div');h.className='heart';h.innerText=['❤️','🌹','✨','💖'][Math.floor(Math.random()*4)];
+  h.style.left=Math.random()*100+'vw';h.style.animationDuration=(Math.random()*3+3)+'s';h.style.fontSize=(Math.random()*15+15)+'px';document.body.appendChild(h);
+}
 </script>
 </body>
 </html>
