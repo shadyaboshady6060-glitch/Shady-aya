@@ -25,34 +25,29 @@ body{font-family:'Cairo',sans-serif;background:#0f0f0f;color:#fff;text-align:cen
 .story{background:#1a1a1a;padding:30px 20px;margin:0 15px 20px;border-radius:30px;border:1px solid #333}
 .link{display:block;background:#b76e4a;color:#fff !important;text-decoration:none;padding:16px;border-radius:50px;font-weight:900;margin:12px 0;font-size:18px}
 .wa{background:#25D366}
-.song-btn{background:#ff6b8a;color:#fff;border:none;padding:14px 25px;border-radius:50px;font-size:18px;font-weight:900;margin:10px;cursor:pointer}
 .heart{position:fixed;top:-20px;animation:fall linear infinite;z-index:999;pointer-events:none}
 @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+#mySong{display:none !important}
 </style>
 </head>
 <body>
 
-<!-- الدعوة بره -->
+<audio id="mySong" src="AUD-20261214-WA0011.mp3" loop preload="auto"></audio>
+
 <div id="cover">
   <div class="envelope">💌</div>
   <p style="color:#e8c07a;letter-spacing:2px">✦ ONE DAY FOREVER ✦</p>
   <h1>دعوة فرح<br>شادي & آية</h1>
   <p style="font-size:18px;opacity:.9">عندنا ليك مفاجأة حلوة جوة 💖</p>
   <button class="btn-open" onclick="openInvite()">✉️ افتح الدعوة</button>
-  <p style="font-size:14px;opacity:.7;margin-top:12px">دوس على الزرار عشان تشوف التفاصيل والأغنية</p>
+  <p style="font-size:14px;opacity:.7;margin-top:12px">دوس على الزرار عشان تشوف التفاصيل</p>
 </div>
 
-<!-- اللي بيظهر بعد الفتح -->
 <div id="content">
   <div class="hero">
     <p style="color:#e8c07a">دعوة فرح</p>
     <h2><span>شادي</span><br>&<br><span>آية</span></h2>
     <p style="margin-top:15px;font-size:22px;font-weight:900;line-height:1.8">هو نصيبي<br>اللي أنا بحمد ربنا إني قابلته ❤️</p>
-    <p style="margin-top:10px">🎵 تامر عاشور - مكاني الصح</p>
-    
-    <!-- الأغنية -->
-    <audio id="mySong" src="AUD-20261214-WA0011.mp3" loop controls style="width:90%;margin:15px auto;display:block"></audio>
-    <button class="song-btn" onclick="document.getElementById('mySong').play()">▶️ شغّل الأغنية هنا لو مشتغلتش</button>
   </div>
 
   <div class="card">
