@@ -27,12 +27,13 @@ body{font-family:'Cairo',sans-serif;background:#0f0f0f;color:#fff;text-align:cen
 .wa{background:#25D366}
 .heart{position:fixed;top:-20px;animation:fall linear infinite;z-index:999;pointer-events:none}
 @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-#player{position:fixed;bottom:5px;left:5px;width:1px;height:1px;opacity:0;pointer-events:none}
 </style>
 </head>
 <body>
 
-<!-- الشاشة الأولى - الدعوة بره -->
+<audio id="mySong" src="AUD-20261214-WA0011.mp3" loop></audio>
+
+<!-- الدعوة بره -->
 <div id="cover">
   <div class="envelope">💌</div>
   <p style="color:#e8c07a;letter-spacing:2px">✦ ONE DAY FOREVER ✦</p>
@@ -42,12 +43,8 @@ body{font-family:'Cairo',sans-serif;background:#0f0f0f;color:#fff;text-align:cen
   <p style="font-size:14px;opacity:.7;margin-top:12px">دوس على الزرار عشان تشوف التفاصيل والأغنية</p>
 </div>
 
-<!-- المحتوى اللي بيظهر بعد الفتح -->
+<!-- اللي بيظهر بعد الفتح -->
 <div id="content">
-  <div id="player">
-    <iframe id="yt" width="300" height="200" src="" allow="autoplay; encrypted-media"></iframe>
-  </div>
-
   <div class="hero">
     <p style="color:#e8c07a">دعوة فرح</p>
     <h2><span>شادي</span><br>&<br><span>آية</span></h2>
@@ -67,7 +64,7 @@ body{font-family:'Cairo',sans-serif;background:#0f0f0f;color:#fff;text-align:cen
       <div><b id="m">0</b><span>دقيقة</span></div>
       <div><b id="s">0</b><span>ثانية</span></div>
     </div>
-    <a class="link" href="https://www.google.com/maps/search/?api=1&query=قاعة+سالي+بارك+ابو+العطا" target="_blank">📍 اضغط للوصول للقاعة</a>
+    <a class="link" href="https://maps.app.goo.gl/F1fqoqaCNwS1nhPx7" target="_blank">📍 اضغط هنا للوصول للقاعة</a>
     <a class="link wa" href="https://wa.me/201000000000?text=مبروك%20يا%20شادي%20وآية%20جايين%20الفرح" target="_blank">أكّد حضورك واتساب 💚</a>
   </div>
 
@@ -81,11 +78,9 @@ body{font-family:'Cairo',sans-serif;background:#0f0f0f;color:#fff;text-align:cen
 
 <script>
 function openInvite(){
+  document.getElementById('mySong').play();
   document.getElementById('cover').style.display='none';
   document.getElementById('content').style.display='block';
-  // شغل الأغنية
-  document.getElementById('yt').src="https://www.youtube.com/embed/8m5p1P9wJ8Y?autoplay=1&loop=1&playlist=8m5p1P9wJ8Y";
-  // شغل القلوب
   for(let i=0;i<25;i++){
     let h=document.createElement('div');h.className='heart';h.innerText=['❤️','🌹','✨','💖'][Math.floor(Math.random()*4)];
     h.style.left=Math.random()*100+'vw';h.style.animationDuration=(Math.random()*3+3)+'s';h.style.fontSize=(Math.random()*15+15)+'px';document.body.appendChild(h);
