@@ -27,12 +27,13 @@ body{font-family:'Cairo',sans-serif;background:#0f0f0f;color:#fff;text-align:cen
 .wa{background:#25D366}
 .heart{position:fixed;top:-20px;animation:fall linear infinite;z-index:999;pointer-events:none}
 @keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
-#mySong{display:none !important}
+/* دي الحركة الصح عشان نخفيها من غير ما المتصفح يمنعها */
+#mySong{position:absolute;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none}
 </style>
 </head>
 <body>
 
-<audio id="mySong" src="AUD-20261214-WA0155.mp3" loop preload="auto"></audio>
+<audio id="mySong" src="AUD-20261214-WA0155.mp3" loop preload="auto" playsinline></audio>
 
 <div id="cover">
   <div class="envelope">💌</div>
@@ -79,8 +80,9 @@ function openInvite(){
   document.getElementById('cover').style.display='none';
   document.getElementById('content').style.display='block';
   var song = document.getElementById('mySong');
+  song.load();
   var p = song.play();
-  if(p){ p.catch(function(){ }); }
+  if(p){ p.then(function(){ console.log('اشتغلت'); }).catch(function(e){ console.log(e); }); }
   for(let i=0;i<25;i++){
     let h=document.createElement('div');h.className='heart';h.innerText=['❤️','🌹','✨','💖'][Math.floor(Math.random()*4)];
     h.style.left=Math.random()*100+'vw';h.style.animationDuration=(Math.random()*3+3)+'s';h.style.fontSize=(Math.random()*15+15)+'px';document.body.appendChild(h);
